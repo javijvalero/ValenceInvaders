@@ -1,0 +1,689 @@
+{
+  "version": 1,
+  "note": "Selección didáctica configurable, no catálogo exhaustivo ni currículo oficial. Se piden todos los números de la ficha, no los de un compuesto concreto. Oxígeno ordinario: −2; excepciones en PRO. O-ex incluye peróxidos (−1), O2F2 (+1), OF2 (+2).",
+  "elements": [
+    {
+      "id": "Li",
+      "symbol": "Li",
+      "name": "Litio",
+      "states": [
+        1
+      ]
+    },
+    {
+      "id": "Na",
+      "symbol": "Na",
+      "name": "Sodio",
+      "states": [
+        1
+      ]
+    },
+    {
+      "id": "K",
+      "symbol": "K",
+      "name": "Potasio",
+      "states": [
+        1
+      ]
+    },
+    {
+      "id": "Ag",
+      "symbol": "Ag",
+      "name": "Plata",
+      "states": [
+        1
+      ]
+    },
+    {
+      "id": "Mg",
+      "symbol": "Mg",
+      "name": "Magnesio",
+      "states": [
+        2
+      ]
+    },
+    {
+      "id": "Ca",
+      "symbol": "Ca",
+      "name": "Calcio",
+      "states": [
+        2
+      ]
+    },
+    {
+      "id": "Ba",
+      "symbol": "Ba",
+      "name": "Bario",
+      "states": [
+        2
+      ]
+    },
+    {
+      "id": "Sr",
+      "symbol": "Sr",
+      "name": "Estroncio",
+      "states": [
+        2
+      ]
+    },
+    {
+      "id": "Zn",
+      "symbol": "Zn",
+      "name": "Zinc",
+      "states": [
+        2
+      ]
+    },
+    {
+      "id": "Al",
+      "symbol": "Al",
+      "name": "Aluminio",
+      "states": [
+        3
+      ]
+    },
+    {
+      "id": "B",
+      "symbol": "B",
+      "name": "Boro",
+      "states": [
+        3
+      ]
+    },
+    {
+      "id": "Fe",
+      "symbol": "Fe",
+      "name": "Hierro",
+      "states": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Cu",
+      "symbol": "Cu",
+      "name": "Cobre",
+      "states": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "Co",
+      "symbol": "Co",
+      "name": "Cobalto",
+      "states": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Ni",
+      "symbol": "Ni",
+      "name": "Níquel",
+      "states": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Sn",
+      "symbol": "Sn",
+      "name": "Estaño",
+      "states": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "Pb",
+      "symbol": "Pb",
+      "name": "Plomo",
+      "states": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "Au",
+      "symbol": "Au",
+      "name": "Oro",
+      "states": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "Hg",
+      "symbol": "Hg",
+      "name": "Mercurio",
+      "states": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "H",
+      "symbol": "H",
+      "name": "Hidrógeno",
+      "states": [
+        -1,
+        1
+      ]
+    },
+    {
+      "id": "O",
+      "symbol": "O",
+      "name": "Oxígeno",
+      "states": [
+        -2
+      ]
+    },
+    {
+      "id": "F",
+      "symbol": "F",
+      "name": "Flúor",
+      "states": [
+        -1
+      ]
+    },
+    {
+      "id": "C",
+      "symbol": "C",
+      "name": "Carbono",
+      "states": [
+        -4,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "Si",
+      "symbol": "Si",
+      "name": "Silicio",
+      "states": [
+        -4,
+        4
+      ]
+    },
+    {
+      "id": "N",
+      "symbol": "N",
+      "name": "Nitrógeno",
+      "states": [
+        -3,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P",
+      "symbol": "P",
+      "name": "Fósforo",
+      "states": [
+        -3,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "S",
+      "symbol": "S",
+      "name": "Azufre",
+      "states": [
+        -2,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "Se",
+      "symbol": "Se",
+      "name": "Selenio",
+      "states": [
+        -2,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "Te",
+      "symbol": "Te",
+      "name": "Telurio",
+      "states": [
+        -2,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": "Cl",
+      "symbol": "Cl",
+      "name": "Cloro",
+      "states": [
+        -1,
+        1,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "Br",
+      "symbol": "Br",
+      "name": "Bromo",
+      "states": [
+        -1,
+        1,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "I",
+      "symbol": "I",
+      "name": "Yodo",
+      "states": [
+        -1,
+        1,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "Cr",
+      "symbol": "Cr",
+      "name": "Cromo",
+      "states": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Mn",
+      "symbol": "Mn",
+      "name": "Manganeso",
+      "states": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "Ti",
+      "symbol": "Ti",
+      "name": "Titanio",
+      "states": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "V",
+      "symbol": "V",
+      "name": "Vanadio",
+      "states": [
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "Mo",
+      "symbol": "Mo",
+      "name": "Molibdeno",
+      "states": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "W",
+      "symbol": "W",
+      "name": "Wolframio",
+      "states": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "Pd",
+      "symbol": "Pd",
+      "name": "Paladio",
+      "states": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "Pt",
+      "symbol": "Pt",
+      "name": "Platino",
+      "states": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "Bi",
+      "symbol": "Bi",
+      "name": "Bismuto",
+      "states": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "As",
+      "symbol": "As",
+      "name": "Arsénico",
+      "states": [
+        -3,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "Sb",
+      "symbol": "Sb",
+      "name": "Antimonio",
+      "states": [
+        -3,
+        3,
+        5
+      ]
+    },
+    {
+      "id": "Zr",
+      "symbol": "Zr",
+      "name": "Circonio",
+      "states": [
+        4
+      ]
+    },
+    {
+      "id": "Nb",
+      "symbol": "Nb",
+      "name": "Niobio",
+      "states": [
+        3,
+        5
+      ]
+    },
+    {
+      "id": "Ta",
+      "symbol": "Ta",
+      "name": "Tántalo",
+      "states": [
+        5
+      ]
+    },
+    {
+      "id": "Re",
+      "symbol": "Re",
+      "name": "Renio",
+      "states": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "La",
+      "symbol": "La",
+      "name": "Lantano",
+      "states": [
+        3
+      ]
+    },
+    {
+      "id": "Ce",
+      "symbol": "Ce",
+      "name": "Cerio",
+      "states": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "Th",
+      "symbol": "Th",
+      "name": "Torio",
+      "states": [
+        4
+      ]
+    },
+    {
+      "id": "U",
+      "symbol": "U",
+      "name": "Uranio",
+      "states": [
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "O-ex",
+      "symbol": "O*",
+      "name": "Oxígeno · excepciones",
+      "states": [
+        -2,
+        -1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "Xe",
+      "symbol": "Xe",
+      "name": "Xenón",
+      "states": [
+        2,
+        4,
+        6,
+        8
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "title": "Metales esenciales",
+      "elements": [
+        "Li",
+        "Na",
+        "K",
+        "Ag",
+        "Mg",
+        "Ca"
+      ],
+      "target": 8,
+      "seconds": 18
+    },
+    {
+      "id": 2,
+      "title": "Ampliar el laboratorio",
+      "elements": [
+        "Ba",
+        "Sr",
+        "Zn",
+        "Al",
+        "B"
+      ],
+      "target": 8,
+      "seconds": 17.35
+    },
+    {
+      "id": 3,
+      "title": "Doble identidad",
+      "elements": [
+        "Fe",
+        "Cu",
+        "Co",
+        "Ni"
+      ],
+      "target": 8,
+      "seconds": 16.7
+    },
+    {
+      "id": 4,
+      "title": "Metales variables",
+      "elements": [
+        "Sn",
+        "Pb",
+        "Au",
+        "Hg"
+      ],
+      "target": 8,
+      "seconds": 16.05
+    },
+    {
+      "id": 5,
+      "title": "Los signos importan",
+      "elements": [
+        "H",
+        "O",
+        "F"
+      ],
+      "target": 8,
+      "seconds": 15.4
+    },
+    {
+      "id": 6,
+      "title": "Carbono y silicio",
+      "elements": [
+        "C",
+        "Si"
+      ],
+      "target": 8,
+      "seconds": 14.75
+    },
+    {
+      "id": 7,
+      "title": "La familia del nitrógeno",
+      "elements": [
+        "N",
+        "P"
+      ],
+      "target": 8,
+      "seconds": 14.1
+    },
+    {
+      "id": 8,
+      "title": "Calcógenos",
+      "elements": [
+        "S",
+        "Se",
+        "Te"
+      ],
+      "target": 8,
+      "seconds": 13.45
+    },
+    {
+      "id": 9,
+      "title": "Halógenos",
+      "elements": [
+        "Cl",
+        "Br",
+        "I"
+      ],
+      "target": 8,
+      "seconds": 12.8
+    },
+    {
+      "id": 10,
+      "title": "Metales de transición",
+      "elements": [
+        "Cr",
+        "Mn"
+      ],
+      "target": 8,
+      "seconds": 12.149999999999999
+    },
+    {
+      "id": 11,
+      "title": "Dominio ESO",
+      "elements": [],
+      "target": 16,
+      "seconds": 11.5
+    },
+    {
+      "id": 12,
+      "title": "PRO I · Transición",
+      "elements": [
+        "Ti",
+        "V",
+        "Mo",
+        "W"
+      ],
+      "target": 8,
+      "seconds": 10.85
+    },
+    {
+      "id": 13,
+      "title": "PRO II · Nuevas familias",
+      "elements": [
+        "Pd",
+        "Pt",
+        "Bi",
+        "As",
+        "Sb"
+      ],
+      "target": 8,
+      "seconds": 10.2
+    },
+    {
+      "id": 14,
+      "title": "PRO III · Metales avanzados",
+      "elements": [
+        "Zr",
+        "Nb",
+        "Ta",
+        "Re"
+      ],
+      "target": 8,
+      "seconds": 9.549999999999999
+    },
+    {
+      "id": 15,
+      "title": "Experto · Lantánidos y actínidos",
+      "elements": [
+        "La",
+        "Ce",
+        "Th",
+        "U"
+      ],
+      "target": 8,
+      "seconds": 8.9
+    },
+    {
+      "id": 16,
+      "title": "Maestro · Excepciones",
+      "elements": [
+        "O-ex",
+        "Xe"
+      ],
+      "target": 8,
+      "seconds": 8.25
+    }
+  ]
+}
