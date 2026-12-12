@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "note": "Selección didáctica configurable, no catálogo exhaustivo ni currículo oficial. Se piden todos los números de la ficha, no los de un compuesto concreto. Oxígeno ordinario: −2; excepciones en PRO. O-ex incluye peróxidos (−1), O2F2 (+1), OF2 (+2).",
+  "version": 2,
+  "note": "Selección didáctica configurable, no catálogo exhaustivo ni currículo oficial. Se piden todos los números de la ficha, no los de un compuesto concreto. ESO según la tabla de clase. El cero de H y O corresponde a H₂ y O₂. Las fichas con asterisco son listas PRO independientes. O-ex incluye peróxidos (−1), O2F2 (+1), OF2 (+2).",
   "elements": [
     {
       "id": "Li",
@@ -27,6 +27,22 @@
       ]
     },
     {
+      "id": "Rb",
+      "symbol": "Rb",
+      "name": "Rubidio",
+      "states": [
+        1
+      ]
+    },
+    {
+      "id": "Cs",
+      "symbol": "Cs",
+      "name": "Cesio",
+      "states": [
+        1
+      ]
+    },
+    {
       "id": "Ag",
       "symbol": "Ag",
       "name": "Plata",
@@ -46,6 +62,22 @@
       "id": "Ca",
       "symbol": "Ca",
       "name": "Calcio",
+      "states": [
+        2
+      ]
+    },
+    {
+      "id": "Be",
+      "symbol": "Be",
+      "name": "Berilio",
+      "states": [
+        2
+      ]
+    },
+    {
+      "id": "Cd",
+      "symbol": "Cd",
+      "name": "Cadmio",
       "states": [
         2
       ]
@@ -127,6 +159,15 @@
       ]
     },
     {
+      "id": "Pt",
+      "symbol": "Pt",
+      "name": "Platino",
+      "states": [
+        2,
+        4
+      ]
+    },
+    {
       "id": "Sn",
       "symbol": "Sn",
       "name": "Estaño",
@@ -168,6 +209,7 @@
       "name": "Hidrógeno",
       "states": [
         -1,
+        0,
         1
       ]
     },
@@ -176,7 +218,8 @@
       "symbol": "O",
       "name": "Oxígeno",
       "states": [
-        -2
+        -2,
+        0
       ]
     },
     {
@@ -203,6 +246,7 @@
       "name": "Silicio",
       "states": [
         -4,
+        2,
         4
       ]
     },
@@ -212,10 +256,7 @@
       "name": "Nitrógeno",
       "states": [
         -3,
-        1,
-        2,
         3,
-        4,
         5
       ]
     },
@@ -227,6 +268,17 @@
         -3,
         3,
         5
+      ]
+    },
+    {
+      "id": "Po",
+      "symbol": "Po",
+      "name": "Polonio",
+      "states": [
+        -2,
+        2,
+        4,
+        6
       ]
     },
     {
@@ -304,14 +356,32 @@
       "name": "Cromo",
       "states": [
         2,
-        3,
-        6
+        3
       ]
     },
     {
       "id": "Mn",
       "symbol": "Mn",
       "name": "Manganeso",
+      "states": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "Cr-ex",
+      "symbol": "Cr*",
+      "name": "Cromo PRO",
+      "states": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Mn-ex",
+      "symbol": "Mn*",
+      "name": "Manganeso PRO",
       "states": [
         2,
         3,
@@ -367,15 +437,6 @@
       "id": "Pd",
       "symbol": "Pd",
       "name": "Paladio",
-      "states": [
-        2,
-        4
-      ]
-    },
-    {
-      "id": "Pt",
-      "symbol": "Pt",
-      "name": "Platino",
       "states": [
         2,
         4
@@ -482,9 +543,22 @@
       ]
     },
     {
+      "id": "N-ex",
+      "symbol": "N*",
+      "name": "Nitrógeno PRO",
+      "states": [
+        -3,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
       "id": "O-ex",
       "symbol": "O*",
-      "name": "Oxígeno · excepciones",
+      "name": "Oxígeno PRO",
       "states": [
         -2,
         -1,
@@ -512,6 +586,8 @@
         "Li",
         "Na",
         "K",
+        "Rb",
+        "Cs",
         "Ag",
         "Mg",
         "Ca"
@@ -523,6 +599,8 @@
       "id": 2,
       "title": "Ampliar el laboratorio",
       "elements": [
+        "Be",
+        "Cd",
         "Ba",
         "Sr",
         "Zn",
@@ -548,6 +626,7 @@
       "id": 4,
       "title": "Metales variables",
       "elements": [
+        "Pt",
         "Sn",
         "Pb",
         "Au",
@@ -591,6 +670,7 @@
       "id": 8,
       "title": "Calcógenos",
       "elements": [
+        "Po",
         "S",
         "Se",
         "Te"
@@ -630,6 +710,8 @@
       "id": 12,
       "title": "PRO I · Transición",
       "elements": [
+        "Cr-ex",
+        "Mn-ex",
         "Ti",
         "V",
         "Mo",
@@ -643,7 +725,6 @@
       "title": "PRO II · Nuevas familias",
       "elements": [
         "Pd",
-        "Pt",
         "Bi",
         "As",
         "Sb"
@@ -679,6 +760,7 @@
       "id": 16,
       "title": "Maestro · Excepciones",
       "elements": [
+        "N-ex",
         "O-ex",
         "Xe"
       ],
